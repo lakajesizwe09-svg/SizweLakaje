@@ -80,5 +80,5 @@ I am also interested in opportunities that allow me to learn, collaborate with o
 ## Connect With Me
 
 - 💼 LinkedIn: [Sizwe Lakaje](https://www.linkedin.com/in/sizwe-lakaje-07a898428)
-- 💻 GitHub: [Sizwe Lakaje](https://github.com/sizwe-lakaje)
+- 💻 GitHub: [Sizwe Lakaje](https://github.com/SizweLakaje)
 - 📧 Email: lakajesizwe09@gmail.com 
